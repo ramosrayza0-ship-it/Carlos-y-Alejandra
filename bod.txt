@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boda de Carlos y Alejandra</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --color-oro: #d4af37;
+            --color-texto: #333;
+        }
+        body {
+            margin: 0;
+            font-family: 'Playfair Display', serif;
+            background-color: #f9f9f7;
+            color: var(--color-texto);
+            text-align: center;
+        }
+        section { padding: 80px 20px; overflow: hidden; }
+        .hero {
+            height: 100vh;
+            background: url('URL_DE_TU_FOTO_PRINCIPAL') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding-bottom: 50px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .btn-interactivo {
+            background-color: var(--color-oro);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 25px;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+            transition: transform 0.3s;
+        }
+        .btn-interactivo:hover { transform: scale(1.1); }
+        .musica-control {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            background: white;
+            border-radius: 50%;
+            padding: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="TU_ARCHIVO_DE_AUDIO.mp3" type="audio/mpeg">
+    </audio>
+    <div class="musica-control" onclick="toggleMusic()">🎵</div>
+
+    <section class="hero" data-aos="fade-in">
+        <h1>Carlos & Alejandra</h1>
+        <p>¡NOS CASAMOS! [cite: 1]</p>
+    </section>
+
+    <section data-aos="fade-up">
+        <h2>Sábado 28 de Marzo, 2026 [cite: 4, 8]</h2>
+        <p>4:00 PM [cite: 10]</p>
+        <h3>Hotel Sol de Ica [cite: 14]</h3>
+        <p>Calle Lima 265, Ica [cite: 15]</p>
+        <a href="URL_GOOGLE_MAPS" class="btn-interactivo">VER UBICACIÓN </a>
+    </section>
+
+    <section data-aos="fade-right">
+        <h2>Confirmar Asistencia [cite: 17]</h2>
+        <p>Tu confirmación es muy importante por los espacios limitados[cite: 25].</p>
+        <a href="https://wa.me/NUMERO_CARLOS" class="btn-interactivo">Confirmar con Carlos [cite: 19]</a>
+        <a href="https://wa.me/NUMERO_ALEJANDRA" class="btn-interactivo">Confirmar con Alejandra [cite: 20]</a>
+    </section>
+
+    <section data-aos="zoom-in">
+        <h2>Regalos [cite: 28]</h2>
+        <p>Si deseas hacernos un presente puedes depositar a: [cite: 30, 31]</p>
+        <p><strong>BBVA:</strong> 0011-0814-0286278537 [cite: 33]</p>
+        <p><strong>CCI:</strong> 01181400028627853711 [cite: 35]</p>
+    </section>
+
+    <section data-aos="fade-up">
+        <h2>Código de Vestimenta [cite: 40]</h2>
+        <p>Ellos: Traje Formal [cite: 42, 44] | Ellas: Vestido Largo [cite: 43, 45]</p>
+        <p><em>*Por favor, evitar rojo, blanco o color hueso.</em></p>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Inicializar animaciones
+        AOS.init({ duration: 1200 });
+
+        // Control de música
+        const music = document.getElementById('bgMusic');
+        function toggleMusic() {
+            if (music.paused) { music.play(); } 
+            else { music.pause(); }
+        }
+    </script>
+</body>
+</html>
